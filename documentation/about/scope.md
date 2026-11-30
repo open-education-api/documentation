@@ -1,4 +1,4 @@
-# OEAPI scope
+# Scope and domains
 
 The OEAPI specification is aimed at providing information related to
 student activities and the general information needs of students.
@@ -19,12 +19,6 @@ given data element.
 Specifically for the RIO implementation, historical data is now also
 being made available.
 
-The current scope of the OEAPI, as mapped to the
-[HORA](https://www.surf.nl/hoger-onderwijs-referentie-architectuur-hora)
-information objects, is shown in the figure below:
-
-![OEAPI mapping to HORA information model](../_media/ooapi_v50_rosa_hora_information_model.png)
-
 ## OEAPI domains
 
 The focus of the OEAPI specification is on providing information in the
@@ -38,8 +32,6 @@ domains:
 For future use, the OEAPI has also been mapped to the
 [MORA](https://mbodigitaal.nl/mora/) information model:
 
-![OEAPI, ROSA, MORA Information model](../_media/ooapi_v50_rosa_mora_information_model.png)
-
 Where the OEAPI maps to:
 
 * Education offering
@@ -50,26 +42,28 @@ Where the OEAPI maps to:
 
 ## Audience
 
-The OEAPI Technical Working Group consists of members from educational
-institutions, software suppliers to these members, as well as sector
-bodies such as
-[VH](https://www.vereniginghogescholen.nl/) and
-[Universities of the Netherlands](https://www.universiteitenvannederland.nl/en).
+The OEAPI Technical Working Group brings together representatives from educational
+institutions, software suppliers and sector bodies such as the
+[Netherlands Association of Universities of Applied Sciences](https://www.vereniginghogescholen.nl/)
+and [Universities of the Netherlands](https://www.universiteitenvannederland.nl/en).
 
 ### Target audience
 
-The Technical Working Group is open to members from other educational sectors.
+The Open Education API (OEAPI) is intended for educational institutions, software
+suppliers and other organisations that exchange education data. The specification
+supports developers, architects and information analysts who design, build or maintain
+these integrations.
 
-![OEAPI positioning in sectoral domains](../_media/ooapi_sector_mapping.png)
+OEAPI has an established focus on higher education, including universities of applied
+sciences, research universities and university medical centres. Institutions in
+secondary vocational education have also expressed interest in using the specification,
+as illustrated by the [OKE programme](https://github.com/NetwerkExamineringDigitalisering/NED-OOAPI).
 
-Owing to the scope of SURF, these sectors are currently limited to
-intermediate vocational education and higher education
-(MBO/HBO, WO and UMCs). For other sectors to join, the governance
-arrangements of the Technical Working Group would need to be revised.
+![OEAPI's established focus in higher education and interest in adoption from secondary vocational education](../_media/website/images/oeapi_audience.png)
 
-There is currently interest from intermediate vocational education
-institutions in using the specification. See the
-[programme OKE](https://github.com/NetwerkExamineringDigitalisering/NED-OOAPI).
+The Technical Working Group is currently open to representatives from secondary
+vocational and higher education. Extending participation to other education sectors
+would require a change to the working group’s governance arrangements.
 
 ## OEAPI cross-sectoral cooperation
 
@@ -77,6 +71,6 @@ The OEAPI has been developed primarily for use in vocational education,
 universities of applied sciences and research universities (in Dutch:
 MBO, HBO and WO).
 
-Work has been undertaken to map OEAPI v5 to the RIO data model. This
+Work has been undertaken to map OEAPI to the RIO data model. This
 mapping has resulted in additional objects and consumer elements.
 Further information on [RIO](/implementation/consumers-and-profiles/rio.md).

@@ -1,4 +1,6 @@
-# Dutch roots
+# Open standards
+
+## Dutch roots
 
 The Open Education API (OEAPI) has its roots in the Netherlands and was
 created to support a more flexible educational application landscape.
@@ -28,19 +30,15 @@ Several European university alliances already make use of the OEAPI:
 
 ## Join us
 
-One of the key pillars of the OEAPI standard is the active involvement
-of its users. Their feedback and contributions help to guide the
-ongoing development of the standard where needed. For this reason, a
-new governance model is currently being developed.
+The OEAPI standard is shaped by its users. Their feedback and contributions
+help guide its development. A new governance model is being developed.
 
-Participation in the Technical Working Group is open to partners
-outside the Netherlands.
+You can get involved by attending OEAPI community meetings. The Technical
+Working Group also welcomes participation from partners outside the Netherlands.
 
-- OEAPI meetings take place during European working hours
-- OEAPI meetings are public
-- OEAPI meeting notes are written in English
-- OEAPI descriptions are written in English
-- OEAPI meetings can be conducted in English
+- OEAPI meetings take place during European working hours.
+- OEAPI documentation is written in English.
+- OEAPI meetings can be conducted in English.
 
-If you are interested in joining, please see the Governance page on
-openonderwijsapi.nl.
+For more information on how to get involved, see the Governance section of the
+[Contributing pages](/contributing/).

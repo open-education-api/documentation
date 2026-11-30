@@ -1,4 +1,4 @@
-# References
+# Who usses OEAPI
 
 Currently the OEAPI is implemented at: universities of applied sciences,
 universities and cross-sectoral. An example of the latter is a tool

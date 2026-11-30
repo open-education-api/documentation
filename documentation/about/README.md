@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD033 -->
 <!-- markdownlint-disable MD059 -->
-# Open Education API 6.0 for interoperability
+# What is OEAPI
 
 For a brief introduction to OEAPI, please take a look at the short
 video below:
@@ -9,7 +9,7 @@ video below:
 <video id="html5_video_872" style="width: 100%; height: 100%;"
 controls="controls" preload="auto" width="630" height="355">
 <source type="video/mp4"
-src="_media/animation_open_education_api_v3.mp4" />
+src="_media/website/videos/animation_open_education_api_v3.mp4" />
 </video>
 </div>
 
@@ -46,7 +46,7 @@ making system integration easier.
 
 The original use case for OEAPI v5.0 is depicted in the figure below:
 
-![OEAPI purpose and use case](../_media/ooapi_v50_components_use_cases.png)
+![OEAPI purpose and use case](../_media/website/images/oeapi_components_use_cases.png)
 
 In the future, additional integration projects may be developed based
 on the OEAPI information model.

@@ -2,14 +2,6 @@
 
 ## Use cases
 
-### OEAPI
-
-Currently the OEAPI is implemented at universities of applied sciences and
-universities for the RIO and EduXchange use case. MBO in the Netherlands also
-implement the OEAPI for pilots like
-[MBO OKE](https://github.com/NetwerkExamineringDigitalisering/NED-OOAPI).
-More future OEAPI use cases will follow.
-
 ### RIO
 
 The Open Education API (OEAPI) facilitates standardised data sharing among

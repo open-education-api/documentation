@@ -7,6 +7,8 @@
 * [Data model](/specification/data-model.md#start)
 * [Extending OEAPI](/specification/extending-oeapi.md#start)
 * [Interfacing](/specification/interfacing.md#start)
+* [Profiling guidelines](/specification/profiling-guidelines.md#start)
+* [Design principles](/specification/design-principles.md#start)
 * [Conventions](/specification/convention/)
   * [Data minimisation](/specification/convention/data-minimisation.md#start)
   * [Enumerations](/specification/convention/enumerations.md#start)
