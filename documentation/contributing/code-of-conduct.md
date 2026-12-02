@@ -13,7 +13,7 @@ Having a Code of Conduct is our way to encourage good behaviour and discourage
 bad behaviour in our open source community.
 
 This Code of Conduct outlines our expectations for participants within the
-OOAPI community as well as steps to reporting unacceptable behaviour. Our goal
+OEAPI community as well as steps to reporting unacceptable behaviour. Our goal
 is to make explicit what we expect from participants in this community as well
 as its leaders.
 

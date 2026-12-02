@@ -1,5 +1,5 @@
 /*
- *  OOAPI Documentation Version Handling
+ *  OEAPI Documentation Version Handling
  *  ------------------------------------------------------
    - Informational banner indicating a version that is not the latest, but may still be under maintenance
    - Banner is fixed at the top of the viewport
@@ -65,13 +65,13 @@
       banner.innerHTML = '';
     } else { // non current, start with assumption of unreleased, change if beta or old
       let className = 'banner-unreleased';
-      let bannerContent = `<strong>OOAPI ${activeVersion.text}</strong>`;
+      let bannerContent = `<strong>OEAPI ${activeVersion.text}</strong>`;
       if (activeVersion.status === 'beta') {
         className = 'banner-beta';
-        bannerContent = `<strong>OOAPI ${activeVersion.text}</strong> (beta) Latest stable: <a href="/${currentVersion.folder}/">${currentVersion.text}</a>`;
+        bannerContent = `<strong>OEAPI ${activeVersion.text}</strong> (beta) Latest stable: <a href="/${currentVersion.folder}/">${currentVersion.text}</a>`;
       } else if (activeVersion.status === 'old') {
         className = 'banner-old';
-        bannerContent = `<strong>OOAPI ${activeVersion.text}</strong> (old) Latest stable: <a href="/${currentVersion.folder}/">${currentVersion.text}</a>`;
+        bannerContent = `<strong>OEAPI ${activeVersion.text}</strong> (old) Latest stable: <a href="/${currentVersion.folder}/">${currentVersion.text}</a>`;
       }
       banner.className = className;
       banner.innerHTML = `<div class="version-banner-inner">${bannerContent}</div>`;
