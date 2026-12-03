@@ -171,7 +171,7 @@ This is a hint, not a security control — the server always determines the fina
 
 ## 8. Enumerations
 
-**Controlled vocabularies are central to interoperability.** Enumerations provide a shared vocabulary across implementations and reduce ambiguity. The base spec defines extensible enumerations using the `x-ooapi-extensible-enum` OpenAPI extension.
+**Controlled vocabularies are central to interoperability.** Enumerations provide a shared vocabulary across implementations and reduce ambiguity. The base spec defines extensible enumerations using the `x-oeapi-extensible-enum` OpenAPI extension.
 
 **Extension with `x-` prefix.** Any custom enumeration values — values not in the standard OEAPI vocabulary — must be prefixed with `x-`. This makes non-standard values immediately visible to implementers and validators.
 

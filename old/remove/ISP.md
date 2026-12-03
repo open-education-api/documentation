@@ -28,7 +28,7 @@ at the educational institutions.
 
 ## The OEAPI objects
 
-![OEAPI objects and their relationships in a schema](https://oeapi.eu/specification/v6.0/source/ooapi_v6.png)
+![OEAPI objects and their relationships in a schema](https://oeapi.eu/specification/v6.0/source/oeapi_v6.png)
 
 ## Description of the objects
 

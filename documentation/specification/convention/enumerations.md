@@ -9,7 +9,7 @@ with a shared vocabulary. This reduces ambiguity, improves data quality and
 helps to ensure that systems interpret exchanged information consistently.
 
 Within the specification, extensible enumerations are implemented using the
-`x-ooapi-extensible-enum` extension. Enumeration values defined in this list
+`x-oeapi-extensible-enum` extension. Enumeration values defined in this list
 represent the standardised OEAPI vocabulary for that field.
 
 Although enumerations are intended to encourage standardisation, the
