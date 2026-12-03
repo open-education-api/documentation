@@ -668,7 +668,7 @@ The following profiles can be used as reference implementations of these guideli
 ### OKE MBO exam administration profile (NED-OOAPI)
 
 **Purpose:** Standardised exchange of exam planning, participant registration, session data, and results between student information systems, planning tools, and exam delivery systems in Dutch MBO (vocational education).  
-**Approach:** Defines a profile of OOAPI v5 with a shortened YAML, per-object field tables, multiple interaction flows, and detailed per-flow documentation. The profile was developed iteratively through a series of pilots.  
+**Approach:** Defines a profile of OEAPI v5 with a shortened YAML, per-object field tables, multiple interaction flows, and detailed per-flow documentation. The profile was developed iteratively through a series of pilots.  
 **Repository:** [full profile repository](https://netwerkexamineringdigitalisering.github.io/NED-OOAPI/)
 **Specification document:** `OKE MBO-toetsafname specs v1.0 (definitief)`, September 2024  
 **What to learn from this profile:** How to structure a detailed profile document, how to document data model changes per object, how to define and document multiple interaction flows, how to manage a multi-stakeholder development process through pilots.
