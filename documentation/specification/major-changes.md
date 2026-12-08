@@ -1,6 +1,18 @@
 # OEAPI v6: Major Changes
 
-## Changes in release cadidate 6.0-RC.3
+This page summarises the most significant changes compared with previous
+versions. Detailed changes for each release are recorded in the changelog.
+
+## Changes in the final 6.0 release
+
+1. **Consumer identification**  
+   The `consumer` query parameter has been removed. The consumer is identified
+   through a request header, as specified in ADR0005.
+
+2. **Extensible enumeration extension renamed**  
+   `x-ooapi-extensible-enum` has been renamed to `x-oeapi-extensible-enum`.
+
+## Changes in release candidate 6.0-RC.3
 
 1. **Content type standardisation**  
    Updated the content type to `application/vnd.oeapi+json`.

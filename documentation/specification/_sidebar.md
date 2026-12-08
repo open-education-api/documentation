@@ -1,13 +1,14 @@
 <!-- markdownlint-disable MD041 -->
 <!-- markdownlint-disable MD033 -->
 * [OEAPI specification](/specification/README.md#start)
-* <li><a href="/specification/specification.html?id=1">API reference</a></li>
 * [Major changes](/specification/major-changes.md#start)
 * [Changelog](/specification/changelog/CHANGELOG.md#start)
 * [Data model](/specification/data-model.md#start)
-* [Extending OEAPI](/specification/extending-oeapi.md#start)
+* [Customising OEAPI](/specification/customising-oeapi.md)
+  * [Consumer guidelines](/specification/customising-oeapi/consumer-guidelines.md#start)
+  * [Profiling guidelines](/specification/customising-oeapi/profiling-guidelines.md#start)
+  * [Ext guidelines](/specification/customising-oeapi/ext-guidelines.md#start)
 * [Interfacing](/specification/interfacing.md#start)
-* [Profiling guidelines](/specification/profiling-guidelines.md#start)
 * [Design principles](/specification/design-principles.md#start)
 * [Conventions](/specification/convention/)
   * [Data minimisation](/specification/convention/data-minimisation.md#start)
