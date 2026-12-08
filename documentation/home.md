@@ -48,3 +48,10 @@ A common standard for exchanging education data between institutions and applica
     </div>
   </a>
 </div>
+
+<a class="oeapi-logo-bar" href="#/about/references.md"
+   aria-label="Who uses the OEAPI?">
+  <span class="oeapi-logo-bar-images">
+    <img src="_media/website/logos_oeapi_users/UNITA/UNITA.jpg" alt="UNITA">
+  </span>
+</a>

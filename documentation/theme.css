@@ -538,12 +538,62 @@ body.with-banner .sidebar {
   padding-bottom: 60px;
 }
 
+/* ========================================================= */
+/*   Institution logo's on who uses page.                    */
+/* ========================================================= */
 
+.markdown-section > ul:has(> li > img[src*="/logos_oeapi_users/"]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
 
+.markdown-section > ul:has(> li > img[src*="/logos_oeapi_users/"]) > li {
+  display: grid;
+  grid-template-rows: 3.5rem auto;
+  justify-items: center;
+  align-content: start;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid rgb(128 128 128 / 25%);
+  border-radius: 0.5rem;
+  text-align: center;
+}
 
+.markdown-section img[src*="/logos_oeapi_users/"] {
+  width: min(100%, 8rem);
+  height: 3.5rem;
+  object-fit: contain;
+  margin: 0;
+}
 
+.markdown-section .oeapi-logo-bar {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.75rem auto 0;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  text-decoration: none;
+}
 
+.oeapi-logo-bar-images {
+  display: flex;
+  gap: clamp(0.375rem, 2vw, 1rem);
+  align-items: center;
+  justify-content: center;
+  min-height: 1.75rem;
+}
 
-
-
-
+.markdown-section .oeapi-logo-bar-images img {
+  display: block;
+  width: min(17vw, 5rem);
+  height: 1.75rem;
+  margin: 0;
+  object-fit: contain;
+}

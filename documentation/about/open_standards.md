@@ -30,11 +30,13 @@ Several European university alliances already make use of the OEAPI:
 
 ## Join us
 
-The OEAPI standard is shaped by its users. Their feedback and contributions
-help guide its development. A new governance model is being developed.
+The OEAPI community helps shape the standard by sharing implementation
+experience, raising practical needs and providing feedback on proposed
+changes.
 
 You can get involved by attending OEAPI community meetings. The Technical
-Working Group also welcomes participation from partners outside the Netherlands.
+Working Group also welcomes participation from partners outside the
+Netherlands.
 
 - OEAPI meetings take place during European working hours.
 - OEAPI documentation is written in English.
