@@ -32,7 +32,7 @@ The technical working group is the implementing body for the standard. Its techn
 * Participation is not limited to higher education institutions, and is open to anyone who can represent the interests of the OEAPI. Suppliers can therefore also join the technical working group.
 * The members of the technical working group are appointed from within the institutions, whereby a solid technical background in the OEAPI standard is a prerequisite.
 * The chair of the technical working group has the authority to appoint or reject candidates, provided that the decision is duly substantiated.
-* Prospective members can enlist by sending an email to [info@openonderwijsapi.nl](mailto:info@openonderwijsapi.nl), with a brief motivation.
+* Prospective members can enlist by sending an email to [info@oeapi.eu](mailto:info@oeapi.eu), with a brief motivation.
 
 ## Community (governance)
 

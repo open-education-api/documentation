@@ -7,7 +7,7 @@
 * [Customising OEAPI](/specification/customising-oeapi.md)
   * [Consumer guidelines](/specification/customising-oeapi/consumer-guidelines.md#start)
   * [Profiling guidelines](/specification/customising-oeapi/profiling-guidelines.md#start)
-  * [Ext guidelines](/specification/customising-oeapi/ext-guidelines.md#start)
+  * [Local extensions guidelines](/specification/customising-oeapi/ext-guidelines.md#start)
 * [Interfacing](/specification/interfacing.md#start)
 * [Design principles](/specification/design-principles.md#start)
 * [Conventions](/specification/convention/)

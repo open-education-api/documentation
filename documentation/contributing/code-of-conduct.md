@@ -19,7 +19,7 @@ as its leaders.
 
 - We explicitly forbid harassment and abusive speech within this community.
 - We request that incidents of misconduct be reported to the Project Team at
-  info@openonderwijsapi.nl
+  info@oeapi.eu
 - We urge participants to refrain from using the community online platforms to
   play out a fight.
 
@@ -102,7 +102,7 @@ We call out examples of behaviours which cause members to lose their good
 standing in the community. These include insulting people on the basis of
 their protected-class status, threatening words, or unwanted sexual attention.
 Rather than fighting back, please report every incident directly to
-info@openonderwijsapi.nl.
+info@oeapi.eu.
 
 Participants in this open source community remain in good standing when they
 do not conduct themselves in a manner that violates this Code of Conduct.
@@ -136,7 +136,7 @@ respect your confidentiality for the purpose of protecting victims of abuse.
 
 If you experience or witness misconduct, or have any other concerns about the
 conduct of members of this project, please report it by contacting us via
-info@openonderwijsapi.nl. All reports will be handled with discretion.
+info@oeapi.eu. All reports will be handled with discretion.
 
 We ask that your report include:
 

@@ -1,7 +1,4 @@
-# OEAPI Consumer Guidelines
-
-**Version:** 0.1 (Draft)  
-**Status:** Draft for review
+# Consumer Guidelines
 
 ## 1. Purpose and scope
 
