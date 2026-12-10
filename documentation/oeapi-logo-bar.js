@@ -30,8 +30,6 @@
         'Czech Technical University in Prague.gif',
         'Ecole Polytechnique.png',
         'Eindhoven University of Technology.png',
-        'HEC Paris.png',
-        'IESE Business School.gif',
         'Tallinn University of Technology.png',
         'Technical University of Denmark.png',
         'Technical University of Munich.gif'
