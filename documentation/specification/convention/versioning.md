@@ -23,8 +23,8 @@ In practice this means:
 - the same principle applies to the optional consumer tuple
 - if no compatible version exists, the server rejects the request
 
-The server always indicates the actual versions used in the response via the
-`Content-Type` header.
+For successful OEAPI representations, the server reports the versions used
+via the `Content-Type` header.
 
 OEAPI deliberately does not use:
 
@@ -34,6 +34,37 @@ OEAPI deliberately does not use:
 - version attributes in the request body
 
 In short: the client chooses, the server validates. There is no negotiation.
+
+## Header syntax
+
+The client uses `Accept` to specify the requested versions. For a successful
+response with an OEAPI representation, the server uses `Content-Type` to
+report the versions it actually used.
+
+Without a consumer:
+
+```http
+Accept: application/vnd.oeapi+json;version=6.1
+Content-Type: application/vnd.oeapi+json;version=6.1
+```
+
+With a consumer:
+
+```http
+Accept: application/vnd.oeapi+json;version=6.1;consumer=mbo-oke-roster-service;consumer-version=2.0
+Content-Type: application/vnd.oeapi+json;version=6.1;consumer=mbo-oke-roster-service;consumer-version=2.0
+```
+
+The following media type parameters apply to both headers:
+
+- `version` is required and identifies the OEAPI version.
+- `consumer` identifies the requested consumer by its key.
+- `consumer-version` identifies the version of that consumer.
+
+The two consumer parameters must either both be present or both be absent.
+Each parameter may occur only once. Version values in headers use
+`MAJOR.MINOR` without the leading `v`. The OEAPI and consumer version numbers
+are independent and may have different major versions.
 
 ## Version format
 
@@ -58,16 +89,8 @@ Patch versions are not used for OEAPI.
 Minor versions are backwards and forwards compatible within the same
 major version.
 
-Implementations that support a specific minor version within a major version
-should also support later minor versions of the same major version, provided
-they ignore unknown optional fields.
-
-For example, an implementation supporting `v6.0` should also be able to process
-responses from `v6.1`.
-
-Implementations must not assume that future minor versions contain exactly the
-same set of attributes. Additional optional data may be introduced in any minor
-version.
+A minor release may introduce additional optional attributes. Forward
+compatibility relies on implementations tolerating unknown optional attributes.
 
 ## Profile version compatibility
 
@@ -141,8 +164,15 @@ The server may provide a compatible higher or lower minor version within
 the requested major version. The same principle applies to the optional
 consumer tuple.
 
-The server always indicates the actual versions used in the response via
-the `Content-Type` header.
+For a request with a consumer, the server must keep the requested consumer
+key and check each version against its own requested major version. The
+selected consumer version must also support the selected OEAPI major version
+and its minimum OEAPI version requirement must be met.
+
+Backwards compatibility alone does not guarantee that an older consumer
+version can satisfy a request for a newer one. If no compatible combination
+exists, the server returns `406 Not Acceptable`. It must not silently omit
+the requested consumer.
 
 ## Unsupported versions
 
@@ -165,16 +195,3 @@ supported by the server.
 For an unsupported consumer version, the response body also includes
 `consumer.consumerKey` to identify the consumer. In that case,
 `supportedVersions` lists the supported versions of that consumer.
-
-## Handling a 406 response
-
-When the server returns `406 Not Acceptable`, the client should inspect
-the requested version and supported versions in the response body.
-
-The client may send a new request using a version supported by the server,
-provided the client also supports that version and the combination of OEAPI
-and consumer versions is compatible.
-
-If client and server have no compatible version in common, the request
-cannot be completed.
-  

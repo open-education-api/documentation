@@ -68,6 +68,7 @@ See the [Data model](/specification/data-model.md) for entity definitions.
 | testComponentOfferingAssociationAttempt | "/test-component-offering-associations/{testComponentOfferingAssociationId}/test-component-offering-association-attempts" | Planning and execution information on an attempt belonging to a test component offering association. |
 | result (as part of an association) | association-specific endpoints | Result of a unit of study participation, study activity or test. |
 | group | "/groups" | A collection of persons that has a relationship with an organisation and optionally an offering. |
+| membership | "/groups/{groupId}/memberships" | A person's membership of a group. |
 | person | "/persons" | A person that has a relationship with this institution. |
 | learningOutcome | "/learning-outcomes" | A statement regarding what a learner knows, understands and is able to do on completion of a learning process. |
 | document | "/documents/{documentId}" | A document that can be referenced by other objects. |
@@ -95,7 +96,7 @@ These three elements of the triad are then classified into 4 different levels:
 
 ## Overview of OEAPI endpoints and their classification
 
-| Data element | Maps to HORA object | HORA CIA* | HORA BIV |
+| Data element | Maps to HORA object | CIA | BIV |
 | --- | --- | --- | --- |
 | service | Not part of HORA (could be part of Institution: "Instelling") | LLL | LLL |
 | organisation | Organisation "Organisatie" | LLL | LLL |
@@ -117,10 +118,10 @@ These three elements of the triad are then classified into 4 different levels:
 | testComponentOfferingAssociationAttempt | Result of a unit of study participation, Study Activity or test "Onderwijseenheidresultaat, Toetsresultaat" | MHL | LHM |
 | result (as part of an association) | Result of a unit of study participation, Study Activity or test "Onderwijseenheidresultaat, Toetsresultaat" | MHL | LHM |
 | group | Collection of persons that has a relationship with an organisation and optionally an offering "Leergroep, Lesgroep" | LML | LML |
-| membership | Not yet mapped | TBD | TBD |
+| membership | Not yet mapped* | HHM | MHH |
 | person | Participant, Employee "Individu, Deelnemer, Alumnus, Medewerker, Contact" | HHM | MHH |
-| learningOutcome | Not yet mapped | TBD | TBD |
-| document | Not yet mapped | TBD | TBD |
+| learningOutcome | Not yet mapped* | LHM | MHL |
+| document | Not yet mapped* | HHM | MHH |
 | room | Room: "Ruimte" | MLM | MLM |
 | building | Building: "Gebouw" | LMM | MML |
 
