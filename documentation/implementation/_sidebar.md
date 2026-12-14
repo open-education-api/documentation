@@ -8,7 +8,7 @@
 * [Acccess control](/implementation/acces-control.md#start)
 * [Data clasification](/implementation/data-classification.md#start)
 * [Generic filtering](/implementation/filtering-generic.md#start)
-* [Service endpoint](/implementation/service-endpoint.md)
+* [Service endpoint](/implementation/service-endpoint.md#start)
 * [Consumers and profiles](/implementation/consumers-and-profiles/)
   * [RIO](/implementation/consumers-and-profiles/rio.md#start)
   * [eduXchange](/implementation/consumers-and-profiles/eduxchange.html#start)

@@ -3,6 +3,22 @@
 The Open Education API (OEAPI) specification defines a shared information
 model and standardised endpoints for exchanging education data.
 
+This section explains what each entity represents, how entities relate
+to one another and which operations are available on each endpoint.
+
+The conventions describe how to structure requests and what to expect in
+responses, including how to filter results, expand linked objects and
+interpret errors. The specification also explains which features are
+optional and how consumers, profiles and extensions can address specific
+needs.
+
+Start with the [data model](/specification/data-model.md) to understand
+the entities and their relationships. Consult the
+[conventions](/specification/convention/) for rules that apply across
+endpoints and the [API reference](#api-reference) for individual operations,
+parameters and response structures. For consumer-specific requirements, see
+[Customising OEAPI](/specification/customising-oeapi.md).
+
 ## API reference
 
 Explore the endpoints, data models and operations defined in the

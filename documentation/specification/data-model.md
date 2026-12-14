@@ -5,7 +5,7 @@ below describe what each entity represents. For the indicative mapping of
 these entities to HORA business objects and CIA/BIV classifications, see
 [Data classification](/implementation/data-classification.md).
 
-![OEAPI objects and their relationships in a schema](https://oeapi.eu/specification/v6.0/source/oeapi_v6.png)
+![OEAPI objects and their relationships in a schema](../_media/website/specification/oeapi_v6.png)
 
 ## Entity definitions
 
