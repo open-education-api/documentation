@@ -24,9 +24,9 @@ the details of the person in an association, this is done by:
 GET /associations/{associationId}?expand=person
 ```
 
-## Endpoints which are expandable
+## Endpoints which have expandable objects
 
-The current list of objects that allow for expansion of the related objects is:
+You can expand linked objects in responses from the following endpoints:
 
 - academic-sessions
 - associations
@@ -77,8 +77,8 @@ will provide
             "value": 3
         }
     },
-    "person": "05035972-0619-4d0b-8a09-7bdb6eee5e6d",
-    "offering": "811aede5-3f86-4ee8-bd58-925df0b0509d"
+    "personId": "05035972-0619-4d0b-8a09-7bdb6eee5e6d",
+    "offeringId": "811aede5-3f86-4ee8-bd58-925df0b0509d"
 }
 ```
 

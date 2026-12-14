@@ -21,3 +21,18 @@ overview of how the endpoints are classified to support these decisions.
 Data from several institutions can be combined in a shared course catalogue or
 a timetabling application. Combining the data does not in itself transfer
 ownership of the source data or change the conditions under which it can be used.
+
+## Access to institutional data
+
+A typical implementation of OEAPI exposes internal (data) service
+endpoints for external consumption. This can be either through
+additional aggregation, e.g. an OEAPI gateway, or directly from the
+OEAPI endpoints of institutions (e.g. Leiden University or Inholland).
+The next figure provides an overview of components that are usually
+used.
+
+![OEAPI components to provide access to API endpoints](../_media/ooapi_v50_components_IAA.png)
+
+See also [Security and IAA](/implementation/security-iaa.md),
+[Access control](/implementation/access-control.md) and
+[Data classification](/implementation/data-classification.md).

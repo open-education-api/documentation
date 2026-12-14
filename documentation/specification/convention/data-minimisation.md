@@ -33,6 +33,13 @@ model.
 always determines the final response shape within the data scope available to
 the client.
 
+Access control determines which data the client is allowed to receive.
+Data minimisation limits the response to what the client needs within
+that scope. Requesting a field does not grant access to it.
+
+For implementation guidance, see
+[Access control](/implementation/access-control.md).
+
 If field selection is implemented, the client can explicitly determine the
 subset of fields it wants to receive via the `fields` query parameter.
 
@@ -51,7 +58,7 @@ Below are three examples to demonstrate the use of the `fields` parameter if
 this is supported.
 
 1. Use of the `fields` query parameter to minimise data fields
-2. Use of the `fields` query parameter to receive only required fields
+2. Use of the `fields` query parameter to receive only the required fields and the requested `email` field
 3. Use of the `fields` query parameter together with `expand`
 
 ## Example 1: Use of the fields query parameter to minimise data fields
@@ -138,7 +145,7 @@ this is supported.
       "description": [
         {
           "language": "en-GB",
-          "value": "Extra time for Maths tests shown in a percentile of the overall time of a test"
+          "value": "25% extra time for Maths tests only"
         }
       ],
       "startDateTime": "2025-05-30T20:00:00+01:00",
@@ -186,7 +193,7 @@ the amount of data being shared:
       "description": [
         {
           "language": "en-GB",
-          "value": "Extra time for Maths tests shown in a percentile of the overall time of a test"
+          "value": "25% extra time for Maths tests only"
         }
       ]
     }
@@ -194,10 +201,10 @@ the amount of data being shared:
 }
 ```
 
-## Example 2: Use of the fields query parameter to receive only required fields
+## Example 2: Use of the `fields` query parameter to receive only the required fields and the requested `email` field
 
-If the client wants to retrieve only the most minimal set of attributes, this
-can be achieved by using the `fields` parameter.
+A client that needs only the required fields and the email address can
+request `email` as the sole additional field.
 
 For example, the following request:
 
@@ -366,7 +373,7 @@ This will provide the association with the expanded `person` object:
         "description": [
           {
             "language": "en-GB",
-            "value": "Extra time for Maths tests shown in a percentile of the overall time of a test"
+            "value": "25% extra time for Maths tests only"
           }
         ],
         "startDateTime": "2025-05-30T20:00:00+01:00",
