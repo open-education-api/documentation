@@ -10,6 +10,23 @@ the data. A client requesting `6.0` may receive `6.1`. Ignore unknown optional
 attributes. If the server returns an earlier minor version, allow for optional
 attributes introduced in later versions to be absent.
 
+For example, if you request OEAPI `6.4`, the server may return any compatible
+`6.x` version. The table shows some possible responses.
+
+| Version in `Content-Type` | How to process the response |
+|---------------------------|-----------------------------|
+| `6.4` | Process the data using the requested version. |
+| `6.5` | Ignore unknown optional attributes added after `6.4`. |
+| `6.3` | Allow for missing optional attributes introduced in `6.4`. |
+| `6.0` | Allow for missing optional attributes introduced after `6.0`. |
+
+The server cannot return `5.x` or `7.x` for this request. If no compatible
+version is available, the server returns `406 Not Acceptable`.
+
+If several versions are compatible, do not assume that the server will
+return the exact match, the nearest minor version or the latest version.
+Use the version reported in `Content-Type`.
+
 ## Requesting a consumer
 
 Send the consumer key and its version together in `Accept`. Choose a consumer
