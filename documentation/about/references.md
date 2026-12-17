@@ -3,6 +3,18 @@
 Educational institutions in the Netherlands and across Europe work with the
 Open Education API (OEAPI) to share education data.
 
+## EuroTeQ
+
+EuroTeQ uses the OEAPI to exchange course data for its
+[shared course catalogue][euroteq-catalogue].
+
+- ![Czech Technical University in Prague][euroteq-1] Czech Technical University in Prague
+- ![École Polytechnique][euroteq-2] École Polytechnique
+- ![Eindhoven University of Technology][euroteq-3] Eindhoven University of Technology
+- ![Tallinn University of Technology][euroteq-6] Tallinn University of Technology
+- ![Technical University of Denmark][euroteq-7] Technical University of Denmark
+- ![Technical University of Munich][euroteq-8] Technical University of Munich
+
 ## UNITA
 
 UNITA has mapped its shared course catalogue to the OEAPI.
@@ -19,18 +31,6 @@ UNITA has mapped its shared course catalogue to the OEAPI.
 - ![Université de Pau et des Pays de l’Adour][unita-10] Université de Pau et des Pays de l’Adour
 - ![Université Savoie Mont Blanc][unita-11] Université Savoie Mont Blanc
 - ![Yuriy Fedkovych Chernivtsi National University][unita-12] Yuriy Fedkovych Chernivtsi National University
-
-## EuroTeQ
-
-EuroTeQ uses the OEAPI to exchange course data for its
-[shared course catalogue][euroteq-catalogue].
-
-- ![Czech Technical University in Prague][euroteq-1] Czech Technical University in Prague
-- ![École Polytechnique][euroteq-2] École Polytechnique
-- ![Eindhoven University of Technology][euroteq-3] Eindhoven University of Technology
-- ![Tallinn University of Technology][euroteq-6] Tallinn University of Technology
-- ![Technical University of Denmark][euroteq-7] Technical University of Denmark
-- ![Technical University of Munich][euroteq-8] Technical University of Munich
 
 ## Dutch institutions
 

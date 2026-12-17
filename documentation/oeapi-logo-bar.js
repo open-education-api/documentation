@@ -6,6 +6,18 @@
   // The Dutch round starts directly with an institution logo.
   const groups = [
     {
+      folder: 'Euroteq',
+      logo: ['EuroTeQ', 'Euroteq.svg'],
+      institutions: [
+        'Czech Technical University in Prague.gif',
+        'Ecole Polytechnique.png',
+        'Eindhoven University of Technology.png',
+        'Tallinn University of Technology.png',
+        'Technical University of Denmark.png',
+        'Technical University of Munich.gif'
+      ]
+    },
+    {
       folder: 'UNITA',
       logo: ['UNITA', 'UNITA.jpg'],
       institutions: [
@@ -21,18 +33,6 @@
         'Université de Pau et des Pays de l Adour.png',
         'Université Savoie Mont Blanc.png',
         'Yuriy Fedkovych Chernivtsi National University.png'
-      ]
-    },
-    {
-      folder: 'Euroteq',
-      logo: ['EuroTeQ', 'Euroteq.svg'],
-      institutions: [
-        'Czech Technical University in Prague.gif',
-        'Ecole Polytechnique.png',
-        'Eindhoven University of Technology.png',
-        'Tallinn University of Technology.png',
-        'Technical University of Denmark.png',
-        'Technical University of Munich.gif'
       ]
     },
     {
