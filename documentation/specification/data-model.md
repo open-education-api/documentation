@@ -1,6 +1,11 @@
 # Data model
 
-![OEAPI objects and their relationships in a schema](https://oeapi.eu/specification/v6.0/source/ooapi_v6.png)
+The diagram shows how OEAPI entities relate to each other. The definitions
+below describe what each entity represents. For the indicative mapping of
+these entities to HORA business objects and CIA/BIV classifications, see
+[Data classification](/implementation/data-classification.md).
+
+![OEAPI objects and their relationships in a schema](../_media/website/specification/oeapi_v6.png)
 
 ## Entity definitions
 
@@ -17,6 +22,9 @@ to documentation, etc.
 A Programme describes a coherent collection of courses leading to a
 certain outcome. Programmes can be repeatedly offered to learners
 through ProgrammeOfferings.
+
+Programmes can be related to one another, for example through a
+parent-child relationship.
 
 #### Course
 
@@ -48,7 +56,7 @@ AcademicSession.
 ### Offerings
 
 Offerings are concrete instances of Educations, taking place at a
-certain time. Offerings come in three forms:
+certain time. Offerings come in four forms:
 
 * ProgrammeOfferings
 * CourseOfferings
@@ -112,6 +120,11 @@ Planning and execution information on an attempt belong to a
 TestComponentOfferingAssociation. Result on the attempt is only
 relevant when a score or rawScore can be determined.
 
+#### Result
+
+A Result records the outcome of a learning activity or assessment within
+an association.
+
 ### Person
 
 A Person provides information about a person related to an
@@ -123,6 +136,9 @@ An Organisation provides information about organisations responsible
 for the execution and recognition of education, either as an
 educational institution or as an organisation providing services,
 internships, or facilities.
+
+Organisations can be related to one another, for example through a
+parent-child relationship between an institution and one of its units.
 
 ### Group
 
